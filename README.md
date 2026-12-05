@@ -10,13 +10,15 @@ Se distribuye como **parche**. Necesitas tu propia copia del juego; la descarga 
 
 ## Estado
 
-Última versión: **[v1.0 — Primera edición castellana](../../releases/tag/v1.0)**. Disponible y en revisión durante la partida.
+Última versión: **[v1.1 — Corrección del bloqueo en combate](../../releases/tag/v1.1)**. Disponible y en revisión durante la partida.
 
-Se han comprobado en **Beetle PCE Fast** el arranque, una partida nueva, la narración, varias conversaciones, los menús, el guardado y la carga de una partida, el inventario y un combate dirigido. También se han recorrido completas tres escenas habladas afectadas por los cambios del motor. Se han corregido los campos internos que recortaban Guardar y alteraban Cambiar/Tirar.
+**Novedades de la v1.1:** corrige el bloqueo que se producía en la v1.0 al caer una unidad en combate. Al derrotar a un enemigo, o al caer Atorushan, el combate se quedaba detenido tras el mensaje «… cae.». Ocurría, por ejemplo, al terminar la primera batalla en el cementerio de los dragones. Los efectos especiales de combate que usan la misma pausa también podían bloquearse. El texto no cambia. Si tenías una partida guardada de la v1.0 en la BRAM, puedes seguir con ella; los estados de emulador de la v1.0 deben descartarse.
+
+Se han comprobado en **Beetle PCE Fast** el arranque, una partida nueva, la narración, varias conversaciones, los menús, el guardado y la carga de una partida, el inventario y combates en el cementerio de los dragones, con victoria y con derrota. También se han recorrido completas tres escenas habladas afectadas por los cambios del motor. Se han corregido los campos internos que recortaban Guardar y alteraban Cambiar/Tirar.
 
 La revisión en emulador es **parcial**: no se ha completado una partida de principio a fin ni probado una consola física. El cotejo íntegro del doblaje queda pendiente. Los cambios de mapa, combate y escenas se han probado también mediante las funciones de desarrollo del juego, activadas únicamente en la RAM de las sesiones de prueba.
 
-La pista traducida v1.0 debe tener MD5 **`94ad9c6ec6ac60dfbe2d294d215432e8`** y SHA-256 **`b2f3fa2082471dfc4ee92b068dda400732eef176a72ba800166cbf8a670ee14b`**. El paquete incluye las huellas del original, del resultado y del parche.
+La pista traducida v1.1 debe tener MD5 **`15cd6f18d11d484249c97ee0804959b9`** y SHA-256 **`da87fcf237c1ddd347f4c8a94503e7da28c7694e0829ecbe35ee458827d17bd6`**. El paquete incluye las huellas del original, del resultado y del parche.
 
 ## Traducción
 
