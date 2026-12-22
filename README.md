@@ -10,15 +10,17 @@ Se distribuye como **parche**. Necesitas tu propia copia del juego; la descarga 
 
 ## Estado
 
-Última versión: **[v1.1 — Corrección del bloqueo en combate](../../releases/tag/v1.1)**. Disponible y en revisión durante la partida.
+Última versión: **[v1.2 — Listas de compra y venta](../../releases/tag/v1.2)**. Disponible y en revisión durante la partida.
 
-**Novedades de la v1.1:** corrige el bloqueo que se producía en la v1.0 al caer una unidad en combate. Al derrotar a un enemigo, o al caer Atorushan, el combate se quedaba detenido tras el mensaje «… cae.». Ocurría, por ejemplo, al terminar la primera batalla en el cementerio de los dragones. Los efectos especiales de combate que usan la misma pausa también podían bloquearse. El texto no cambia. Si tenías una partida guardada de la v1.0 en la BRAM, puedes seguir con ella; los estados de emulador de la v1.0 deben descartarse.
+**Novedades de la v1.2.** Corregidas las listas de las tiendas. La palabra «pulsos» ocupaba una segunda línea y desajustaba la selección. Ahora cada artículo y su precio ocupan una sola fila. La unidad sigue junto al saldo. Se han probado compras de armas, armaduras y objetos en Urwan y la venta de una tienda de campaña. Aplica la actualización a la pista 02 original y arranca desde el CUE sin cargar estados rápidos de la versión anterior.
+
+**La v1.1** corrige el bloqueo que se producía en la v1.0 al caer una unidad en combate. Al derrotar a un enemigo, o al caer Atorushan, el combate se quedaba detenido tras el mensaje «… cae.». Ocurría, por ejemplo, al terminar la primera batalla en el cementerio de los dragones. Los efectos especiales de combate que usan la misma pausa también podían bloquearse. El texto no cambia. Si tenías una partida guardada de la v1.0 en la BRAM, puedes seguir con ella; los estados de emulador de la v1.0 deben descartarse.
 
 Se han comprobado en **Beetle PCE Fast** el arranque, una partida nueva, la narración, varias conversaciones, los menús, el guardado y la carga de una partida, el inventario y combates en el cementerio de los dragones, con victoria y con derrota. También se han recorrido completas tres escenas habladas afectadas por los cambios del motor. Se han corregido los campos internos que recortaban Guardar y alteraban Cambiar/Tirar.
 
 La revisión en emulador es **parcial**: no se ha completado una partida de principio a fin ni probado una consola física. El cotejo íntegro del doblaje queda pendiente. Los cambios de mapa, combate y escenas se han probado también mediante las funciones de desarrollo del juego, activadas únicamente en la RAM de las sesiones de prueba.
 
-La pista traducida v1.1 debe tener MD5 **`15cd6f18d11d484249c97ee0804959b9`** y SHA-256 **`da87fcf237c1ddd347f4c8a94503e7da28c7694e0829ecbe35ee458827d17bd6`**. El paquete incluye las huellas del original, del resultado y del parche.
+La pista traducida v1.2 debe tener MD5 **`a0b94bb9191b8c137954682d01ed3d4f`** y SHA-256 **`8f84ffcde7ff5f5f3c8e48c15a93856aa540421a2d2688a876c58f4b72cabc50`**. El paquete incluye las huellas del original, del resultado y del parche.
 
 ## Traducción
 
