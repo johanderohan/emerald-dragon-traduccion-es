@@ -10,7 +10,9 @@ Se distribuye como **parche**. Necesitas tu propia copia del juego; la descarga 
 
 ## Estado
 
-Última versión: **[v1.2 — Listas de compra y venta](../../releases/tag/v1.2)**. Disponible y en revisión durante la partida.
+Última versión: **[v1.3 — Taberna de Fuowi y menús](../../releases/tag/v1.3)**. Disponible y en revisión durante la partida.
+
+**Novedades de la v1.3.** Corregido el bloqueo al hablar con el tabernero de Fuowi. Las opciones aparecían juntas, fuera del recuadro, y no se podía continuar tras pedir una bebida. La 1.3 recupera los saltos de línea en 34 menús, incluidos los de la taberna. Se han probado en Beetle PCE Fast las opciones de beber, pagar, cancelar, dar propina, amenazar y salir del diálogo. Queda probar el resto de los menús en partida y la consola física.
 
 **Novedades de la v1.2.** Corregidas las listas de las tiendas. La palabra «pulsos» ocupaba una segunda línea y desajustaba la selección. Ahora cada artículo y su precio ocupan una sola fila. La unidad sigue junto al saldo. Se han probado compras de armas, armaduras y objetos en Urwan y la venta de una tienda de campaña. Aplica la actualización a la pista 02 original y arranca desde el CUE sin cargar estados rápidos de la versión anterior.
 
@@ -20,7 +22,7 @@ Se han comprobado en **Beetle PCE Fast** el arranque, una partida nueva, la narr
 
 La revisión en emulador es **parcial**: no se ha completado una partida de principio a fin ni probado una consola física. El cotejo íntegro del doblaje queda pendiente. Los cambios de mapa, combate y escenas se han probado también mediante las funciones de desarrollo del juego, activadas únicamente en la RAM de las sesiones de prueba.
 
-La pista traducida v1.2 debe tener MD5 **`a0b94bb9191b8c137954682d01ed3d4f`** y SHA-256 **`8f84ffcde7ff5f5f3c8e48c15a93856aa540421a2d2688a876c58f4b72cabc50`**. El paquete incluye las huellas del original, del resultado y del parche.
+La pista traducida v1.3 debe tener MD5 **`f3584d7c97814ac2f5eb515823c7f12d`** y SHA-256 **`e509d11c691eab49bd33bbaa9a27f5a43ab2a9b25d995cac8b367c20c48b0cd4`**. El paquete incluye las huellas del original, del resultado y del parche.
 
 ## Traducción
 
